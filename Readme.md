@@ -1,12 +1,12 @@
 # Domino Effect
-**v1.2.0**
+**v1.2.1**
 
 A highly optimized, vanilla-friendly chain destruction datapack for Minecraft Java Edition.
 Minecraftに一括破壊機能を追加する、シンプルで軽量なデータパックです。
 
 ## Supported Version
 
-* Minecraft Java Edition 26.3
+* Minecraft Java Edition 26.4
 
 ## Author
 
